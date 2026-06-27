@@ -1,0 +1,8 @@
+# For local testing without Docker
+requests==2.31.0
+pandas==2.2.0
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+
+# Uncomment to install Airflow locally (optional — Docker is recommended)
+# apache-airflow==2.8.1

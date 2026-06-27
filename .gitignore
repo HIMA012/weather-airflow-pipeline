@@ -1,0 +1,24 @@
+# Environment — NEVER push to GitHub
+.env
+
+# Airflow logs (can be huge)
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
