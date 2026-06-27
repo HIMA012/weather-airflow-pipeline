@@ -28,7 +28,7 @@ An automated data pipeline that fetches real-time weather data for **10 Gulf & N
 
 | Tool | Purpose |
 |------|---------|
-| Apache Airflow 2.8 | Pipeline orchestration, scheduling, monitoring |
+| Apache Airflow 3.2 | Pipeline orchestration, scheduling, monitoring |
 | OpenWeather API | Free weather data source |
 | Python + Pandas | Data extraction and transformation |
 | PostgreSQL | Structured storage |
